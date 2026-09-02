@@ -16,6 +16,9 @@
     <a href="{{ route('categories.create') }}">
         Добавить категорию
     </a>
+    <a href="{{ route('home') }}">
+        На главную
+    </a>
 
     <hr>
 

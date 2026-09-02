@@ -85,6 +85,14 @@
     <p>{{ session('error') }}</p>
     @endif
 
+    @auth
+        @if(auth()->user()->role === 'admin')
+            <a href="{{ route('products.edit', $product) }}">
+                 Редактировать
+             </a>
+        @endif
+    @endauth
+
     <a href="{{ route('games.index') }}">
         Назад к играм
     </a>

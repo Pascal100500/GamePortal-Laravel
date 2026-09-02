@@ -17,6 +17,10 @@
         Добавить игру
     </a>
 
+    <a href="{{ route('home') }}">
+        На главную
+    </a>
+
     <hr>
 
     @if($products->isEmpty())

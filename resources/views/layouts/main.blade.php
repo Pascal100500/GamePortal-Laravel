@@ -36,6 +36,23 @@
 </header>
 
 <nav>
+    @auth
+        @if(auth()->user()->role === 'admin')
+
+            <a href="{{ route('categories.index') }}">
+                 Управление категориями
+            </a>
+            
+            <a href="{{ route('products.index') }}">
+                Управление играми
+             </a>
+
+             <a href="{{ route('products.create') }}">
+                 Добавить игру
+             </a>
+        @endif
+    @endauth
+
     <a href="/">Главная</a>
     <a href="{{ route('games.index') }}">Игры</a>
     <a href="{{ route('about') }}">О разработчике</a>
